@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "902861240177",
+    "firebase_url": "https://esp-7e4e4-default-rtdb.firebaseio.com",
+    "project_id": "esp-7e4e4",
+    "storage_bucket": "esp-7e4e4.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:902861240177:android:2623304443205765551221",
+        "android_client_info": {
+          "package_name": "com.example.androiddashboard"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "902861240177-802521190772-web.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB31j5L_1M_2N_3O_4P_5Q_6R_7S_8T_9U_0V_1W_2X_3Y_4Z"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "902861240177-802521190772-web.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

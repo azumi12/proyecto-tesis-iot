@@ -1,0 +1,9 @@
+<resources>
+    <color name="background_color">#F5F5F5</color>
+    <color name="temperature_bg">#FF7043</color> <!-- Naranja -->
+    <color name="humidity_bg">#29B6F6</color>    <!-- Celeste -->
+    <color name="primary_color">#6200EE</color>  <!-- Morado -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="success_text">#388E3C</color>   <!-- Verde -->
+</resources>

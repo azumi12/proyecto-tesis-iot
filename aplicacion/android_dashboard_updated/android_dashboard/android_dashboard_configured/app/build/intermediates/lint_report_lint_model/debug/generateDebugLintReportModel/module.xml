@@ -1,0 +1,19 @@
+<lint-module
+    format="1"
+    dir="/home/ubuntu/android_dashboard_app/android_dashboard_app/app"
+    name=":app"
+    type="APP"
+    maven="AndroidDashboardApp:app:"
+    agpVersion="8.2.0"
+    buildFolder="build"
+    bootClassPath="/home/ubuntu/Android/sdk/platforms/android-34/android.jar:/home/ubuntu/Android/sdk/build-tools/34.0.0/core-lambda-stubs.jar"
+    javaSourceLevel="1.8"
+    compileTarget="android-34"
+    neverShrinking="true">
+  <lintOptions
+      abortOnError="true"
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true"/>
+  <variant name="debug"/>
+</lint-module>

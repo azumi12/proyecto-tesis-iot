@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.2.0" type="partial_results">
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.example.androiddashboard.LoginActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <location id="R.xml.colors"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/xml/colors.xml"
+            line="1"
+            column="1"
+            startOffset="0"
+            endLine="9"
+            endColumn="13"
+            endOffset="440"/>
+        <entry
+            name="model"
+            string="color[error_text(U),text_primary(U),humidity_text(U),temperature_bg(U),success_text(U),primary_color(U),temperature_text(U),background_color(U),text_secondary(U),humidity_bg(U)],drawable[button_primary(U),gradient_background(U),error_background(U),ic_logout(U),info_background(U),ic_person(U),success_background(U),button_secondary(U),ic_account(U),spinner_background(U),status_online(U),ic_temperature(U),ic_email(U),ic_dashboard(U),ic_launcher_background(U),ic_humidity(U),ic_lock(U),button_outline(U)],id[welcomeTextView(U),startDateButton(U),timestampText(U),titleTextView(U),temperatureText(U),historyRecyclerView(U),fullNameEditText(U),startDateText(U),loginButton(U),reportContentText(U),lastUpdateText(U),severityIndicator(U),messageText(U),deviceText(U),humidityText(U),confirmPasswordEditText(U),dateSelectionCard(U),typeText(U),generateReportButton(U),subtitleTextView(U),action_logout(U),temperatureValue(U),statsContainer(U),historyButton(U),emailEditText(U),actionsCard(U),humidityValue(U),endDateButton(U),endDateText(U),alertsButton(U),emptyTextView(U),registerButton(U),progressBar(U),alertsRecyclerView(U),reportsButton(U),successTextView(U),usernameEditText(U),statusCard(D),passwordEditText(U),errorTextView(U),loginCard(U),roleSpinner(U),backToLoginButton(U),headerCard(U),logoImageView(U),reportCard(D),statusText(U),footerTextView(D),testInfoTextView(U),registerCard(U)],layout[item_history(U),activity_dashboard(U),activity_login(U),activity_alerts(U),activity_main(U),item_alert(U),activity_reports(U),activity_register(U),activity_history(U)],menu[dashboard_menu(U)],mipmap[ic_launcher_round(U),ic_launcher_foreground(U),ic_launcher(U)],string[app_name(U)],style[Theme_Material3_DayNight_NoActionBar(R),Theme_AndroidDashboardApp(U)],xml[data_extraction_rules(U),colors(D),backup_rules(U)];a^5,d^5,e^5,f^5,11^5,12^5,13^5,14^4,16^5,17^5,1a^5,1b^5,4e^1^8^15^6^19^2,4f^7^b^47^3^15^9^19^32^1^1b^5^35^14^4^8,50^b^17^48^1f^2f^16^1a^c^0^a^11^5^e^44^4c,51^7^b^47^8^53,53^1b^5^1^8,54^7^b^47^1^8^1b^5^a^2c,55^b^17^48^1f^2f^16^f^12^1a^8^13^c^0^10^4^a^11^5^4d,56^7^b^47^8^4e,57^d,58^18^59,5a^18^59,5d^5c;;;"/>
+    </map>
+
+</incidents>

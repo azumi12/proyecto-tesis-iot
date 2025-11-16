@@ -1,0 +1,270 @@
+[
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_ic_person.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/ic_person.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_ic_gas_simple.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/ic_gas_simple.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.example.androiddashboard.app-main-41:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.example.androiddashboard.app-main-41:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_ic_history.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/ic_history.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_button_secondary.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/button_secondary.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/layout_activity_reports.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/layout/activity_reports.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.androiddashboard.app-main-41:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_ic_humidity_modern.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/ic_humidity_modern.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.androiddashboard.app-main-41:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_ic_reports.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/ic_reports.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_ic_temperature_modern.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/ic_temperature_modern.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.androiddashboard.app-main-41:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_logout_button_background.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/logout_button_background.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_ic_humidity_simple.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/ic_humidity_simple.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_ic_lock.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/ic_lock.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_ic_dashboard.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/ic_dashboard.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_ic_account.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/ic_account.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_ic_alerts.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/ic_alerts.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.androiddashboard.app-main-41:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.androiddashboard.app-main-41:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/layout_activity_alerts.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/layout/activity_alerts.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_status_online.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/status_online.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/layout_item_history.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/layout/item_history.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_gradient_temperature.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/gradient_temperature.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/xml_colors.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/xml/colors.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_button_primary.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/button_primary.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/layout_item_alert_simple.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/layout/item_alert_simple.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.androiddashboard.app-main-41:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.androiddashboard.app-main-41:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.androiddashboard.app-main-41:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/layout_activity_register.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_ic_email.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/ic_email.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_ic_logout.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/ic_logout.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/xml_backup_rules.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_button_outline.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/button_outline.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_gradient_background.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/gradient_background.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_ic_humidity.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/ic_humidity.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.example.androiddashboard.app-main-41:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_ic_temperature_simple.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/ic_temperature_simple.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/menu_dashboard_menu.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/menu/dashboard_menu.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_ic_temperature.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/ic_temperature.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_gradient_background_modern.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/gradient_background_modern.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_error_background.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/error_background.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_button_modern.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/button_modern.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_success_background.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/success_background.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/layout_activity_history.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/layout/activity_history.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_card_background_modern.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/card_background_modern.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_info_background.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/info_background.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_status_indicator_green.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/status_indicator_green.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_button_outline_modern.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/button_outline_modern.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_logout_button_simple.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/logout_button_simple.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/layout_item_alert.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/layout/item_alert.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.androiddashboard.app-main-41:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_spinner_background.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/spinner_background.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.androiddashboard.app-main-41:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.androiddashboard.app-main-41:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/layout_activity_dashboard_new.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/layout/activity_dashboard_new.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/drawable_gradient_humidity.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/drawable/gradient_humidity.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/layout_activity_dashboard.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.androiddashboard.app-main-41:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/layout_activity_login.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.androiddashboard.app-merged_res-39:/layout_activity_main.xml.flat",
+        "source": "com.example.androiddashboard.app-main-41:/layout/activity_main.xml"
+    }
+]

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_web_client_id" translatable="false">902861240177-802521190772-web.apps.googleusercontent.com</string>
+    <string name="firebase_database_url" translatable="false">https://esp-7e4e4-default-rtdb.firebaseio.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">902861240177</string>
+    <string name="google_api_key" translatable="false">AIzaSyB31j5L_1M_2N_3O_4P_5Q_6R_7S_8T_9U_0V_1W_2X_3Y_4Z</string>
+    <string name="google_app_id" translatable="false">1:902861240177:android:2623304443205765551221</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyB31j5L_1M_2N_3O_4P_5Q_6R_7S_8T_9U_0V_1W_2X_3Y_4Z</string>
+    <string name="google_storage_bucket" translatable="false">esp-7e4e4.appspot.com</string>
+    <string name="project_id" translatable="false">esp-7e4e4</string>
+</resources>

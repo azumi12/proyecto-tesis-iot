@@ -1,0 +1,103 @@
+#include <WiFi.h>
+#include <HTTPClient.h>
+#include "DHT.h"
+#include "time.h"
+
+// --- Configuración WiFi ---
+const char* ssid = "DIRECCION";
+const char* password = "DREHCO0123456789*";
+
+// --- Firebase (REST API) ---
+const char* firebaseURL = "https://esp-7e4e4-default-rtdb.firebaseio.com/sensores.json"; 
+
+// --- Configuración de sensores ---
+#define DHTPIN 4
+#define DHTTYPE DHT11
+#define MQ2PIN 25
+
+DHT dht(DHTPIN, DHTTYPE);
+
+// --- Configuración de NTP ---
+const char* ntpServer = "pool.ntp.org";
+const long gmtOffset_sec = -5 * 3600;  // UTC-5 para Perú
+const int daylightOffset_sec = 0;
+
+void setup() {
+  Serial.begin(115200);
+  pinMode(MQ2PIN, INPUT);
+  dht.begin();
+
+  Serial.print("Conectando a WiFi");
+  WiFi.begin(ssid, password);
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(500);
+    Serial.print(".");
+  }
+  Serial.println("\n✅ Conectado a WiFi");
+  Serial.print("Dirección IP: ");
+  Serial.println(WiFi.localIP());
+
+  // Configurar NTP
+  configTime(gmtOffset_sec, daylightOffset_sec, ntpServer);
+}
+
+unsigned long getTimestampMillis() {
+  struct tm timeinfo;
+  if (!getLocalTime(&timeinfo)) {
+    Serial.println("⚠️ Error obteniendo hora NTP");
+    return millis(); // fallback si NTP falla
+  }
+  time_t now;
+  time(&now);
+  return (unsigned long)now * 1000; // convertir a milisegundos
+}
+
+void loop() {
+  if (WiFi.status() == WL_CONNECTED) {
+    float temperatura = dht.readTemperature();
+    float humedad = dht.readHumidity();
+    int gas = analogRead(MQ2PIN);
+
+    if (isnan(temperatura) || isnan(humedad)) {
+      Serial.println("⚠️ Error al leer DHT11");
+      delay(2000);
+      return;
+    }
+
+    unsigned long timestamp = getTimestampMillis();
+
+    // --- Crear JSON ---
+    String jsonData = "{";
+    jsonData += "\"timestamp\": " + String(timestamp) + ",";
+    jsonData += "\"temperatura\": " + String(temperatura, 2) + ",";
+    jsonData += "\"humedad\": " + String(humedad, 2) + ",";
+    jsonData += "\"gas\": " + String(gas);
+    jsonData += "}";
+
+    // --- Enviar a Firebase ---
+    HTTPClient http;
+    http.begin(firebaseURL);
+    http.addHeader("Content-Type", "application/json");
+
+    int httpResponseCode = http.POST(jsonData);
+
+    if (httpResponseCode > 0) {
+      Serial.println("✅ Datos enviados a Firebase (nodo sensores)");
+      Serial.print("Código HTTP: ");
+      Serial.println(httpResponseCode);
+      Serial.println("📦 JSON: " + jsonData);
+    } else {
+      Serial.print("❌ Error al enviar: ");
+      Serial.println(httpResponseCode);
+    }
+
+    http.end();
+  } else {
+    Serial.println("⚠️ WiFi desconectado, reconectando...");
+    WiFi.begin(ssid, password);
+  }
+
+  delay(5000);
+}
+
+

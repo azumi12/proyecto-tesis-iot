@@ -1,0 +1,464 @@
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/java/com/example/androiddashboard/AlertsActivity.java:133: Warning: Implicitly using the default locale is a common source of bugs: Use toUpperCase(Locale) instead. For strings meant to be internal use Locale.ROOT, otherwise Locale.getDefault(). [DefaultLocale]
+            holder.typeTextView.setText(alert.type != null ? alert.type.toUpperCase() : "ALERTA");
+                                                                        ~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/java/com/example/androiddashboard/AlertsActivity.java:138: Warning: Implicitly using the default locale is a common source of bugs: Use toLowerCase(Locale) instead. For strings meant to be internal use Locale.ROOT, otherwise Locale.getDefault(). [DefaultLocale]
+            switch (alert.severity != null ? alert.severity.toLowerCase() : "medium") {
+                                                            ~~~~~~~~~~~
+
+   Explanation for issues of type "DefaultLocale":
+   Calling String#toLowerCase() or #toUpperCase() without specifying an
+   explicit locale is a common source of bugs. The reason for that is that
+   those methods will use the current locale on the user's device, and even
+   though the code appears to work correctly when you are developing the app,
+   it will fail in some locales. For example, in the Turkish locale, the
+   uppercase replacement for i is not I.
+
+   If you want the methods to just perform ASCII replacement, for example to
+   convert an enum name, call String#toUpperCase(Locale.US) instead. If you
+   really want to use the current locale, call
+   String#toUpperCase(Locale.getDefault()) instead.
+
+   https://developer.android.com/reference/java/util/Locale.html#default_locale
+
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/build.gradle:37: Warning: A newer version of androidx.core:core-ktx than 1.12.0 is available: 1.17.0 [GradleDependency]
+    implementation 'androidx.core:core-ktx:1.12.0'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/build.gradle:38: Warning: A newer version of androidx.appcompat:appcompat than 1.6.1 is available: 1.7.1 [GradleDependency]
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/build.gradle:39: Warning: A newer version of com.google.android.material:material than 1.11.0 is available: 1.13.0 [GradleDependency]
+    implementation 'com.google.android.material:material:1.11.0'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/build.gradle:40: Warning: A newer version of androidx.constraintlayout:constraintlayout than 2.1.4 is available: 2.2.1 [GradleDependency]
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/build.gradle:59: Warning: A newer version of com.google.firebase:firebase-bom than 32.7.0 is available: 34.2.0 [GradleDependency]
+    implementation platform('com.google.firebase:firebase-bom:32.7.0')
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/build.gradle:64: Warning: A newer version of androidx.test.ext:junit than 1.1.5 is available: 1.3.0 [GradleDependency]
+    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/build.gradle:65: Warning: A newer version of androidx.test.espresso:espresso-core than 3.5.1 is available: 3.7.0 [GradleDependency]
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "GradleDependency":
+   This detector looks for usages of libraries where the version you are using
+   is not the current stable release. Using older versions is fine, and there
+   are cases where you deliberately want to stick with an older version.
+   However, you may simply not be aware that a more recent version is
+   available, and that is what this lint check helps find.
+
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/java/com/example/androiddashboard/AlertsActivity.java:118: Warning: It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort. [NotifyDataSetChanged]
+            notifyDataSetChanged();
+            ~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/java/com/example/androiddashboard/HistoryActivity.java:118: Warning: It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort. [NotifyDataSetChanged]
+            notifyDataSetChanged();
+            ~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "NotifyDataSetChanged":
+   The RecyclerView adapter's onNotifyDataSetChanged method does not specify
+   what about the data set has changed, forcing any observers to assume that
+   all existing items and structure may no longer be valid. `LayoutManager`s
+   will be forced to fully rebind and relayout all visible views.
+
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/item_history.xml:51: Warning: This tag and its children can be replaced by one <TextView/> and a compound drawable [UseCompoundDrawables]
+            <LinearLayout
+             ~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/item_history.xml:77: Warning: This tag and its children can be replaced by one <TextView/> and a compound drawable [UseCompoundDrawables]
+            <LinearLayout
+             ~~~~~~~~~~~~
+
+   Explanation for issues of type "UseCompoundDrawables":
+   A LinearLayout which contains an ImageView and a TextView can be more
+   efficiently handled as a compound drawable (a single TextView, using the
+   drawableTop, drawableLeft, drawableRight and/or drawableBottom attributes
+   to draw one or more images adjacent to the text).
+
+   If the two widgets are offset from each other with margins, this can be
+   replaced with a drawablePadding attribute.
+
+   There's a lint quickfix to perform this conversion in the Eclipse plugin.
+
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/item_history.xml:43: Warning: Set android:baselineAligned="false" on this element for better performance [DisableBaselineAlignment]
+        <LinearLayout
+         ~~~~~~~~~~~~
+
+   Explanation for issues of type "DisableBaselineAlignment":
+   When a LinearLayout is used to distribute the space proportionally between
+   nested layouts, the baseline alignment property should be turned off to
+   make the layout computation faster.
+
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_alerts.xml:7: Warning: Possible overdraw: Root element paints background @color/background_color with a theme that also paints a background (inferred theme is @style/Theme.AndroidDashboardApp) [Overdraw]
+    android:background="@color/background_color"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_dashboard.xml:7: Warning: Possible overdraw: Root element paints background @color/background_color with a theme that also paints a background (inferred theme is @style/Theme.AndroidDashboardApp) [Overdraw]
+    android:background="@color/background_color"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_history.xml:7: Warning: Possible overdraw: Root element paints background @color/background_color with a theme that also paints a background (inferred theme is @style/Theme.AndroidDashboardApp) [Overdraw]
+    android:background="@color/background_color"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_reports.xml:7: Warning: Possible overdraw: Root element paints background @color/background_color with a theme that also paints a background (inferred theme is @style/Theme.AndroidDashboardApp) [Overdraw]
+    android:background="@color/background_color"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "Overdraw":
+   If you set a background drawable on a root view, then you should use a
+   custom theme where the theme background is null. Otherwise, the theme
+   background will be painted first, only to have your custom background
+   completely cover it; this is called "overdraw".
+
+   NOTE: This detector relies on figuring out which layouts are associated
+   with which activities based on scanning the Java code, and it's currently
+   doing that using an inexact pattern matching algorithm. Therefore, it can
+   incorrectly conclude which activity the layout is associated with and then
+   wrongly complain that a background-theme is hidden.
+
+   If you want your custom background on multiple pages, then you should
+   consider making a custom theme with your custom background and just using
+   that theme instead of a root element background.
+
+   Of course it's possible that your custom drawable is translucent and you
+   want it to be mixed with the background. However, you will get better
+   performance if you pre-mix the background with your drawable and use that
+   resulting image or color as a custom theme background instead.
+
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/xml/colors.xml:1: Warning: The resource R.xml.colors appears to be unused [UnusedResources]
+<resources>
+^
+
+   Explanation for issues of type "UnusedResources":
+   Unused resources make applications larger and slow down builds.
+
+
+   The unused resource check can ignore tests. If you want to include
+   resources that are only referenced from tests, consider packaging them in a
+   test source set instead.
+
+   You can include test sources in the unused resource check by setting the
+   system property lint.unused-resources.include-tests =true, and to exclude
+   them (usually for performance reasons), use
+   lint.unused-resources.exclude-tests =true.
+   ,
+
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml:2: Warning: The application adaptive icon is missing a monochrome tag [MonochromeLauncherIcon]
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+^
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml:2: Warning: The application adaptive roundIcon is missing a monochrome tag [MonochromeLauncherIcon]
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+^
+
+   Explanation for issues of type "MonochromeLauncherIcon":
+   If android:roundIcon and android:icon are both in your manifest, you must
+   either remove the reference to android:roundIcon if it is not needed; or,
+   supply the monochrome icon in the drawable defined by the android:roundIcon
+   and android:icon attribute.
+
+   For example, if android:roundIcon and android:icon are both in the
+   manifest, a launcher might choose to use android:roundIcon over
+   android:icon to display the adaptive app icon. Therefore, your themed
+   application iconwill not show if your monochrome attribute is not also
+   specified in android:roundIcon.
+
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_dashboard.xml:193: Warning: Buttons in button bars should be borderless; use style="?android:attr/buttonBarButtonStyle" (and ?android:attr/buttonBarStyle on the parent) [ButtonStyle]
+                <Button
+                 ~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_dashboard.xml:205: Warning: Buttons in button bars should be borderless; use style="?android:attr/buttonBarButtonStyle" (and ?android:attr/buttonBarStyle on the parent) [ButtonStyle]
+                <Button
+                 ~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_dashboard.xml:218: Warning: Buttons in button bars should be borderless; use style="?android:attr/buttonBarButtonStyle" (and ?android:attr/buttonBarStyle on the parent) [ButtonStyle]
+                <Button
+                 ~~~~~~
+
+   Explanation for issues of type "ButtonStyle":
+   Button bars typically use a borderless style for the buttons. Set the
+   style="?android:attr/buttonBarButtonStyle" attribute on each of the
+   buttons, and set style="?android:attr/buttonBarStyle" on the parent layout
+
+   https://d.android.com/r/studio-ui/designer/material/dialogs
+
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/java/com/example/androiddashboard/AlertsActivity.java:77: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                    emptyTextView.setText("No hay alertas disponibles");
+                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/java/com/example/androiddashboard/AlertsActivity.java:93: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                emptyTextView.setText("Error al cargar alertas");
+                                      ~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/java/com/example/androiddashboard/AlertsActivity.java:160: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                holder.statusTextView.setText("RESUELTO");
+                                              ~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/java/com/example/androiddashboard/AlertsActivity.java:166: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                holder.statusTextView.setText("ACTIVO");
+                                              ~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/java/com/example/androiddashboard/DashboardActivity.java:61: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+        welcomeTextView.setText("¡Bienvenido al Dashboard IoT!");
+                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/java/com/example/androiddashboard/DashboardActivity.java:66: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+        if (statusTextView != null) statusTextView.setText("Conectando a Firebase...");
+                                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/java/com/example/androiddashboard/DashboardActivity.java:67: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+        if (lastUpdateTextView != null) lastUpdateTextView.setText("Última actualización: --");
+                                                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/java/com/example/androiddashboard/DashboardActivity.java:135: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                        statusTextView.setText("Conectado a Firebase");
+                                               ~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/java/com/example/androiddashboard/DashboardActivity.java:138: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                        statusTextView.setText("Desconectado de Firebase");
+                                               ~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/java/com/example/androiddashboard/DashboardActivity.java:153: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                    statusTextView.setText("Error de conexión");
+                                           ~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/java/com/example/androiddashboard/DashboardActivity.java:164: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            lastUpdateTextView.setText("Última actualización: " + currentTime);
+                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/java/com/example/androiddashboard/DashboardActivity.java:164: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            lastUpdateTextView.setText("Última actualización: " + currentTime);
+                                       ~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/java/com/example/androiddashboard/HistoryActivity.java:77: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                    emptyTextView.setText("No hay datos históricos disponibles");
+                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/java/com/example/androiddashboard/HistoryActivity.java:93: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                emptyTextView.setText("Error al cargar datos históricos");
+                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/java/com/example/androiddashboard/LoginActivity.java:136: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            loginButton.setText("Iniciando sesión...");
+                                ~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/java/com/example/androiddashboard/LoginActivity.java:138: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            loginButton.setText("Iniciar Sesión");
+                                ~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/java/com/example/androiddashboard/RegisterActivity.java:201: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            registerButton.setText("Registrando usuario...");
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/java/com/example/androiddashboard/RegisterActivity.java:203: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            registerButton.setText("Registrar Usuario");
+                                   ~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/java/com/example/androiddashboard/ReportsActivity.java:141: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            reportContentTextView.setText("Generando reporte...");
+                                          ~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/java/com/example/androiddashboard/ReportsActivity.java:163: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                reportContentTextView.setText("Error al generar el reporte. Intenta nuevamente.");
+                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "SetTextI18n":
+   When calling TextView#setText
+   * Never call Number#toString() to format numbers; it will not handle
+   fraction separators and locale-specific digits properly. Consider using
+   String#format with proper format specifications (%d or %f) instead.
+   * Do not pass a string literal (e.g. "Hello") to display text. Hardcoded
+   text can not be properly translated to other languages. Consider using
+   Android resource strings instead.
+   * Do not build messages by concatenating text chunks. Such messages can not
+   be properly translated.
+
+   https://developer.android.com/guide/topics/resources/localization.html
+
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_alerts.xml:32: Warning: Hardcoded string "Alertas del Sistema", should use @string resource [HardcodedText]
+                android:text="Alertas del Sistema"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_alerts.xml:42: Warning: Hardcoded string "Notificaciones y eventos importantes", should use @string resource [HardcodedText]
+                android:text="Notificaciones y eventos importantes"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_alerts.xml:68: Warning: Hardcoded string "No hay alertas disponibles", should use @string resource [HardcodedText]
+        android:text="No hay alertas disponibles"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_dashboard.xml:33: Warning: Hardcoded string "¡Bienvenido al Dashboard IoT!", should use @string resource [HardcodedText]
+                android:text="¡Bienvenido al Dashboard IoT!"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_dashboard.xml:43: Warning: Hardcoded string "Monitor de Sensores ESP32", should use @string resource [HardcodedText]
+                android:text="Monitor de Sensores ESP32"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_dashboard.xml:88: Warning: Hardcoded string "Temperature", should use @string resource [HardcodedText]
+                    android:contentDescription="Temperature" />
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_dashboard.xml:95: Warning: Hardcoded string "24.5°C", should use @string resource [HardcodedText]
+                    android:text="24.5°C"
+                    ~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_dashboard.xml:103: Warning: Hardcoded string "Temperatura", should use @string resource [HardcodedText]
+                    android:text="Temperatura"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_dashboard.xml:133: Warning: Hardcoded string "Humidity", should use @string resource [HardcodedText]
+                    android:contentDescription="Humidity" />
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_dashboard.xml:140: Warning: Hardcoded string "65%", should use @string resource [HardcodedText]
+                    android:text="65%"
+                    ~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_dashboard.xml:148: Warning: Hardcoded string "Humedad", should use @string resource [HardcodedText]
+                    android:text="Humedad"
+                    ~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_dashboard.xml:181: Warning: Hardcoded string "Acciones Rápidas", should use @string resource [HardcodedText]
+                android:text="Acciones Rápidas"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_dashboard.xml:200: Warning: Hardcoded string "Historial", should use @string resource [HardcodedText]
+                    android:text="Historial"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_dashboard.xml:213: Warning: Hardcoded string "Alertas", should use @string resource [HardcodedText]
+                    android:text="Alertas"
+                    ~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_dashboard.xml:225: Warning: Hardcoded string "Reportes", should use @string resource [HardcodedText]
+                    android:text="Reportes"
+                    ~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_dashboard.xml:257: Warning: Hardcoded string "Estado del Sistema", should use @string resource [HardcodedText]
+                android:text="Estado del Sistema"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_dashboard.xml:278: Warning: Hardcoded string "Conectado a Supabase", should use @string resource [HardcodedText]
+                    android:text="Conectado a Supabase"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_dashboard.xml:289: Warning: Hardcoded string "Última actualización: Ahora", should use @string resource [HardcodedText]
+                android:text="Última actualización: Ahora"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_history.xml:32: Warning: Hardcoded string "Historial de Sensores", should use @string resource [HardcodedText]
+                android:text="Historial de Sensores"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_history.xml:42: Warning: Hardcoded string "Últimos 100 registros", should use @string resource [HardcodedText]
+                android:text="Últimos 100 registros"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_history.xml:68: Warning: Hardcoded string "No hay datos disponibles", should use @string resource [HardcodedText]
+        android:text="No hay datos disponibles"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_login.xml:21: Warning: Hardcoded string "Logo", should use @string resource [HardcodedText]
+            android:contentDescription="Logo"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_login.xml:32: Warning: Hardcoded string "Monitor IoT", should use @string resource [HardcodedText]
+            android:text="Monitor IoT"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_login.xml:46: Warning: Hardcoded string "Acceso al sistema de sensores", should use @string resource [HardcodedText]
+            android:text="Acceso al sistema de sensores"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_login.xml:77: Warning: Hardcoded string "Email", should use @string resource [HardcodedText]
+                    android:hint="Email"
+                    ~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_login.xml:93: Warning: Hardcoded string "Contraseña", should use @string resource [HardcodedText]
+                    android:hint="Contraseña"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_login.xml:133: Warning: Hardcoded string "Iniciar Sesión", should use @string resource [HardcodedText]
+                    android:text="Iniciar Sesión"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_login.xml:144: Warning: Hardcoded string "👤 Registrar Nuevo Usuario", should use @string resource [HardcodedText]
+                    android:text="👤 Registrar Nuevo Usuario"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_login.xml:160: Warning: Hardcoded string "Para probar, registra un usuario nuevo:nEmail: tu@email.comnContraseña: mínimo 6 caracteresnLos usuarios ahora se almacenan en Supabase", should use @string resource [HardcodedText]
+            android:text="Para probar, registra un usuario nuevo:\nEmail: tu@email.com\nContraseña: mínimo 6 caracteres\nLos usuarios ahora se almacenan en Supabase"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_login.xml:175: Warning: Hardcoded string "Sistema de Monitoreo ESP32 v1.0", should use @string resource [HardcodedText]
+            android:text="Sistema de Monitoreo ESP32 v1.0"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_register.xml:21: Warning: Hardcoded string "Logo", should use @string resource [HardcodedText]
+            android:contentDescription="Logo"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_register.xml:32: Warning: Hardcoded string "Registro de Usuario", should use @string resource [HardcodedText]
+            android:text="Registro de Usuario"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_register.xml:46: Warning: Hardcoded string "Crear nueva cuenta en el sistema IoT", should use @string resource [HardcodedText]
+            android:text="Crear nueva cuenta en el sistema IoT"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_register.xml:77: Warning: Hardcoded string "Correo Electrónico", should use @string resource [HardcodedText]
+                    android:hint="Correo Electrónico"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_register.xml:93: Warning: Hardcoded string "Nombre Completo", should use @string resource [HardcodedText]
+                    android:hint="Nombre Completo"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_register.xml:109: Warning: Hardcoded string "Nombre de Usuario", should use @string resource [HardcodedText]
+                    android:hint="Nombre de Usuario"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_register.xml:125: Warning: Hardcoded string "Contraseña", should use @string resource [HardcodedText]
+                    android:hint="Contraseña"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_register.xml:142: Warning: Hardcoded string "Confirmar Contraseña", should use @string resource [HardcodedText]
+                    android:hint="Confirmar Contraseña"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_register.xml:159: Warning: Hardcoded string "Tipo de Usuario", should use @string resource [HardcodedText]
+                    android:text="Tipo de Usuario"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_register.xml:210: Warning: Hardcoded string "Registrar Usuario", should use @string resource [HardcodedText]
+                    android:text="Registrar Usuario"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_register.xml:221: Warning: Hardcoded string "Volver al Login", should use @string resource [HardcodedText]
+                    android:text="Volver al Login"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_register.xml:236: Warning: Hardcoded string "Sistema de Monitoreo ESP32 v1.0", should use @string resource [HardcodedText]
+            android:text="Sistema de Monitoreo ESP32 v1.0"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_reports.xml:37: Warning: Hardcoded string "Reportes del Sistema", should use @string resource [HardcodedText]
+                    android:text="Reportes del Sistema"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_reports.xml:47: Warning: Hardcoded string "Análisis estadístico de sensores", should use @string resource [HardcodedText]
+                    android:text="Análisis estadístico de sensores"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_reports.xml:79: Warning: Hardcoded string "Seleccionar Período", should use @string resource [HardcodedText]
+                    android:text="Seleccionar Período"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_reports.xml:95: Warning: Hardcoded string "Fecha inicio:", should use @string resource [HardcodedText]
+                        android:text="Fecha inicio:"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_reports.xml:104: Warning: Hardcoded string "01/01/2024", should use @string resource [HardcodedText]
+                        android:text="01/01/2024"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_reports.xml:114: Warning: Hardcoded string "Cambiar", should use @string resource [HardcodedText]
+                        android:text="Cambiar"
+                        ~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_reports.xml:132: Warning: Hardcoded string "Fecha fin:", should use @string resource [HardcodedText]
+                        android:text="Fecha fin:"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_reports.xml:141: Warning: Hardcoded string "08/01/2024", should use @string resource [HardcodedText]
+                        android:text="08/01/2024"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_reports.xml:151: Warning: Hardcoded string "Cambiar", should use @string resource [HardcodedText]
+                        android:text="Cambiar"
+                        ~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_reports.xml:163: Warning: Hardcoded string "Generar Reporte", should use @string resource [HardcodedText]
+                    android:text="Generar Reporte"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_reports.xml:206: Warning: Hardcoded string "Resultado del Reporte", should use @string resource [HardcodedText]
+                    android:text="Resultado del Reporte"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/activity_reports.xml:215: Warning: Hardcoded string "Selecciona un período y genera un reporte para ver los datos estadísticos de los sensores.", should use @string resource [HardcodedText]
+                    android:text="Selecciona un período y genera un reporte para ver los datos estadísticos de los sensores."
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/menu/dashboard_menu.xml:5: Warning: Hardcoded string "Cerrar sesión", should use @string resource [HardcodedText]
+        android:title="Cerrar sesión"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/item_alert.xml:39: Warning: Hardcoded string "TEMPERATURA", should use @string resource [HardcodedText]
+                    android:text="TEMPERATURA"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/item_alert.xml:56: Warning: Hardcoded string "ACTIVO", should use @string resource [HardcodedText]
+                    android:text="ACTIVO"
+                    ~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/item_alert.xml:69: Warning: Hardcoded string "Temperatura alta detectada: 35.2°C", should use @string resource [HardcodedText]
+                android:text="Temperatura alta detectada: 35.2°C"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/item_alert.xml:79: Warning: Hardcoded string "01/01/2024 12:00", should use @string resource [HardcodedText]
+                android:text="01/01/2024 12:00"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/item_history.xml:27: Warning: Hardcoded string "01/01/2024 12:00:00", should use @string resource [HardcodedText]
+                android:text="01/01/2024 12:00:00"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/item_history.xml:36: Warning: Hardcoded string "ESP32-001", should use @string resource [HardcodedText]
+                android:text="ESP32-001"
+                ~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/item_history.xml:63: Warning: Hardcoded string "Temperature", should use @string resource [HardcodedText]
+                    android:contentDescription="Temperature" />
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/item_history.xml:69: Warning: Hardcoded string "24.5°C", should use @string resource [HardcodedText]
+                    android:text="24.5°C"
+                    ~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/item_history.xml:89: Warning: Hardcoded string "Humidity", should use @string resource [HardcodedText]
+                    android:contentDescription="Humidity" />
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubuntu/android_dashboard_app/android_dashboard_app/app/src/main/res/layout/item_history.xml:95: Warning: Hardcoded string "65%", should use @string resource [HardcodedText]
+                    android:text="65%"
+                    ~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "HardcodedText":
+   Hardcoding text attributes directly in layout files is bad for several
+   reasons:
+
+   * When creating configuration variations (for example for landscape or
+   portrait) you have to repeat the actual text (and keep it up to date when
+   making changes)
+
+   * The application cannot be translated to other languages by just adding
+   new translations for existing string resources.
+
+   There are quickfixes to automatically extract this hardcoded string into a
+   resource lookup.
+
+0 errors, 109 warnings

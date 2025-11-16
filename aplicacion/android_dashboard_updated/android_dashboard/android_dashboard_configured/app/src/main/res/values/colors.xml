@@ -1,0 +1,43 @@
+<resources>
+    <!-- Colores principales -->
+    <color name="background_color">#F5F7FA</color>
+    <color name="primary_color">#667EEA</color>
+    <color name="primary_dark">#5A67D8</color>
+    <color name="accent_color">#764BA2</color>
+    <color name="text_primary">#2D3748</color>
+    <color name="text_secondary">#718096</color>
+    <color name="text_light">#A0AEC0</color>
+    <color name="temperature_text">#FF6B6B</color>
+    <color name="humidity_text">#4ECDC4</color>
+
+    <!-- Colores de estado -->
+    <color name="error_text">#E53E3E</color>
+    <color name="success_text">#38A169</color>
+    <color name="warning_text">#D69E2E</color>
+    <color name="info_text">#3182CE</color>
+
+    <!-- Colores para tarjetas de sensores -->
+    <color name="temperature_bg">#FF6B6B</color>
+    <color name="temperature_bg_light">#FFE3E3</color>
+    <color name="humidity_bg">#4ECDC4</color>
+    <color name="humidity_bg_light">#E0F7F5</color>
+    <color name="gas_bg">#45B7D1</color>
+    <color name="gas_bg_light">#E1F5FE</color>
+    
+    <!-- Colores para fondos de tarjetas -->
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_shadow">#1A202C</color>
+    
+    <!-- Colores para botones -->
+    <color name="button_primary">#667EEA</color>
+    <color name="button_secondary">#EDF2F7</color>
+    <color name="button_danger">#E53E3E</color>
+    
+    <!-- Colores para gradientes -->
+    <color name="gradient_start">#667EEA</color>
+    <color name="gradient_end">#764BA2</color>
+    <color name="gradient_temp_start">#FF6B6B</color>
+    <color name="gradient_temp_end">#FF8E53</color>
+    <color name="gradient_humidity_start">#4ECDC4</color>
+    <color name="gradient_humidity_end">#44A08D</color>
+</resources>

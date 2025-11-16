@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_color">#121212</color>
+    <color name="error_text">#F44336</color>
+    <color name="humidity_bg">#03A9F4</color>
+    <color name="humidity_text">#03A9F4</color>
+    <color name="primary_color">#2196F3</color>
+    <color name="success_text">#4CAF50</color>
+    <color name="temperature_bg">#FF5722</color>
+    <color name="temperature_text">#FF5722</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <string name="app_name">AndroidDashboardApp</string>
+    <string name="default_web_client_id" translatable="false">123456789012-abcdefghijklmnopqrstuvwxyz123456.apps.googleusercontent.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">123456789012</string>
+    <string name="google_api_key" translatable="false">AIzaSyABCDEFGHIJKLMNOPQRSTUVWXYZ1234567</string>
+    <string name="google_app_id" translatable="false">1:123456789012:android:abcdef123456789</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyABCDEFGHIJKLMNOPQRSTUVWXYZ1234567</string>
+    <string name="google_storage_bucket" translatable="false">tu-proyecto-firebase.appspot.com</string>
+    <string name="project_id" translatable="false">tu-proyecto-firebase</string>
+    <style name="Theme.AndroidDashboardApp" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@android:color/holo_blue_light</item>
+        <item name="colorPrimaryDark">@android:color/holo_blue_dark</item>
+        <item name="colorAccent">@android:color/holo_orange_light</item>
+    </style>
+</resources>
